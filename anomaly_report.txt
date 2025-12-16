@@ -1,0 +1,47 @@
+Stock Price Anomaly Report
+===================================
+
+Total anomalies detected: 42
+
+1. 2024-01-04 - Volume Surge
+2. 2024-01-05 - Volume Surge
+3. 2024-01-11 - Volume Surge
+4. 2024-01-12 - Volume Surge
+5. 2024-01-15 - Volume Surge
+6. 2024-01-16 - Price Drop (-6.71)
+7. 2024-01-16 - Volatility Breakout
+8. 2024-01-16 - Volume Surge
+9. 2024-02-05 - Price Spike (13.91)
+10. 2024-02-05 - Volume Surge
+11. 2024-02-06 - Price Drop (-6.28)
+12. 2024-02-23 - Price Spike (10.27)
+13. 2024-02-23 - Volume Surge
+14. 2024-03-11 - Price Spike (6.51)
+15. 2024-03-11 - Volume Surge
+16. 2024-03-13 - Price Drop (-9.3)
+17. 2024-04-18 - Volume Surge
+18. 2024-05-23 - Volume Surge
+19. 2024-06-04 - Price Drop (-6.5)
+20. 2024-06-04 - Volume Surge
+21. 2024-08-07 - Price Spike (5.91)
+22. 2024-09-02 - Price Spike (7.21)
+23. 2024-09-02 - Volume Surge
+24. 2024-09-03 - Volume Surge
+25. 2024-09-27 - Volume Surge
+26. 2024-11-14 - Price Spike (6.33)
+27. 2024-11-14 - Volume Surge
+28. 2024-12-30 - Volume Surge
+29. 2025-01-13 - Price Drop (-5.13)
+30. 2025-01-21 - Price Drop (-5.66)
+31. 2025-02-12 - Volume Surge
+32. 2025-02-28 - Price Drop (-6.36)
+33. 2025-02-28 - Volume Surge
+34. 2025-03-03 - Volume Surge
+35. 2025-03-05 - Price Spike (5.19)
+36. 2025-03-27 - Volume Surge
+37. 2025-04-08 - Price Spike (5.29)
+38. 2025-05-12 - Price Spike (5.86)
+39. 2025-05-28 - Volume Surge
+40. 2025-06-26 - Volume Surge
+41. 2025-06-27 - Volume Surge
+42. 2025-07-31 - Volume Surge

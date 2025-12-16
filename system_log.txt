@@ -1,0 +1,188 @@
+[2025-12-13 11:36:03] Cleaning data
+[2025-12-13 11:36:03] Calculating indicators
+[2025-12-13 11:36:03] Started detect_anomalies
+[2025-12-13 11:36:03] Detecting anomalies
+[2025-12-13 11:36:03] Total anomalies detected: 33
+[2025-12-13 11:36:03] Finished detect_anomalies
+[2025-12-13 11:36:03] Generating anomaly report
+[2025-12-13 11:36:03] Generating anomaly plot
+[2025-12-13 11:38:21] Anomaly plot saved
+[2025-12-13 11:38:28] Anomaly plot saved
+[2025-12-13 11:38:34] Cleaning data
+[2025-12-13 11:38:34] Calculating indicators
+[2025-12-13 11:38:34] Started detect_anomalies
+[2025-12-13 11:38:34] Detecting anomalies
+[2025-12-13 11:38:34] Total anomalies detected: 42
+[2025-12-13 11:38:34] Finished detect_anomalies
+[2025-12-13 11:38:34] Generating anomaly report
+[2025-12-13 11:38:34] Generating anomaly plot
+[2025-12-13 11:39:01] Anomaly plot saved
+[2025-12-13 11:39:13] Cleaning data
+[2025-12-13 11:39:13] Calculating indicators
+[2025-12-13 11:39:13] Started detect_anomalies
+[2025-12-13 11:39:13] Detecting anomalies
+[2025-12-13 11:39:13] Total anomalies detected: 33
+[2025-12-13 11:39:13] Finished detect_anomalies
+[2025-12-13 11:39:13] Generating anomaly report
+[2025-12-13 11:39:13] Generating anomaly plot
+[2025-12-13 11:46:40] Anomaly plot saved
+[2025-12-13 11:46:44] Anomaly plot saved
+[2025-12-13 11:46:51] Cleaning data
+[2025-12-13 11:46:51] Calculating indicators
+[2025-12-13 11:46:51] Started detect_anomalies
+[2025-12-13 11:46:51] Detecting anomalies
+[2025-12-13 11:46:51] Total anomalies detected: 42
+[2025-12-13 11:46:51] Finished detect_anomalies
+[2025-12-13 11:46:51] Generating anomaly report
+[2025-12-13 11:46:51] Generating anomaly plot
+[2025-12-13 11:50:44] Cleaning data
+[2025-12-13 11:50:44] Rows after cleaning: 492
+[2025-12-13 11:50:44] Calculating indicators
+[2025-12-13 11:50:44] Started detect_anomalies
+[2025-12-13 11:50:44] Detecting anomalies
+[2025-12-13 11:50:44] Total anomalies detected: 42
+[2025-12-13 11:50:44] Finished detect_anomalies
+[2025-12-13 11:50:44] Generating anomaly report
+[2025-12-13 11:50:44] Generating anomaly plot
+[2025-12-13 11:50:44] Anomaly plot saved successfully
+[2025-12-13 12:04:09] Cleaning data
+[2025-12-13 12:04:09] Rows after cleaning: 497
+[2025-12-13 12:04:09] Calculating indicators
+[2025-12-13 12:04:09] Started detect_anomalies
+[2025-12-13 12:04:09] Detecting anomalies
+[2025-12-13 12:04:09] Total anomalies detected: 33
+[2025-12-13 12:04:09] Finished detect_anomalies
+[2025-12-13 12:04:09] Generating anomaly report
+[2025-12-13 12:04:09] Generating anomaly plot
+[2025-12-13 12:04:09] Anomaly plot saved successfully
+[2025-12-13 12:33:56] Cleaning data
+[2025-12-13 12:33:56] Rows after cleaning: 492
+[2025-12-13 12:33:56] Calculating indicators
+[2025-12-13 12:33:56] Started detect_anomalies
+[2025-12-13 12:33:56] Detecting anomalies
+[2025-12-13 12:33:56] Total anomalies detected: 42
+[2025-12-13 12:33:56] Finished detect_anomalies
+[2025-12-13 12:33:56] Generating anomaly report
+[2025-12-13 12:33:56] Generating anomaly plot
+[2025-12-13 12:33:56] Anomaly plot saved successfully
+[2025-12-13 12:35:51] Cleaning data
+[2025-12-13 12:35:51] Rows after cleaning: 492
+[2025-12-13 12:35:51] Calculating indicators
+[2025-12-13 12:35:51] Started detect_anomalies
+[2025-12-13 12:35:51] Detecting anomalies
+[2025-12-13 12:35:51] Total anomalies detected: 42
+[2025-12-13 12:35:51] Finished detect_anomalies
+[2025-12-13 12:35:51] Generating anomaly report
+[2025-12-13 12:35:51] Generating anomaly plot
+[2025-12-13 12:35:51] Anomaly plot saved successfully
+[2025-12-14 16:30:25] Cleaning data
+[2025-12-14 16:30:25] Rows after cleaning: 492
+[2025-12-14 16:30:25] Calculating indicators
+[2025-12-14 16:30:25] Started detect_anomalies
+[2025-12-14 16:30:25] Detecting anomalies
+[2025-12-14 16:30:25] Total anomalies detected: 42
+[2025-12-14 16:30:25] Finished detect_anomalies
+[2025-12-14 16:30:25] Generating anomaly report
+[2025-12-14 16:30:25] Generating anomaly plot
+[2025-12-14 16:30:25] Anomaly plot saved successfully
+[2025-12-15 15:00:34] Cleaning data
+[2025-12-15 15:00:34] Rows after cleaning: 492
+[2025-12-15 15:00:34] Calculating indicators
+[2025-12-15 15:00:34] Started detect_anomalies
+[2025-12-15 15:00:34] Detecting anomalies
+[2025-12-15 15:00:34] Total anomalies detected: 42
+[2025-12-15 15:00:34] Finished detect_anomalies
+[2025-12-15 15:00:34] Generating anomaly report
+[2025-12-15 15:00:34] Generating anomaly plot
+[2025-12-15 15:00:34] Anomaly plot saved successfully
+[2025-12-15 15:08:06] Cleaning data
+[2025-12-15 15:08:06] Rows after cleaning: 497
+[2025-12-15 15:08:06] Calculating indicators
+[2025-12-15 15:08:06] Started detect_anomalies
+[2025-12-15 15:08:06] Detecting anomalies
+[2025-12-15 15:08:06] Total anomalies detected: 33
+[2025-12-15 15:08:06] Finished detect_anomalies
+[2025-12-15 15:08:06] Generating anomaly report
+[2025-12-15 15:08:06] Generating anomaly plot
+[2025-12-15 15:08:06] Anomaly plot saved successfully
+[2025-12-15 19:02:43] Cleaning data
+[2025-12-15 19:02:43] Rows after cleaning: 492
+[2025-12-15 19:02:43] Calculating indicators
+[2025-12-15 19:02:43] Started detect_anomalies
+[2025-12-15 19:02:43] Detecting anomalies
+[2025-12-15 19:02:43] Total anomalies detected: 42
+[2025-12-15 19:02:43] Finished detect_anomalies
+[2025-12-15 19:02:43] Generating anomaly report
+[2025-12-15 19:02:43] Generating anomaly plot
+[2025-12-15 19:02:43] Anomaly plot saved successfully
+[2025-12-15 20:20:44] Cleaning data
+[2025-12-15 20:20:44] Rows after cleaning: 497
+[2025-12-15 20:20:44] Calculating indicators
+[2025-12-15 20:20:44] Started detect_anomalies
+[2025-12-15 20:20:44] Detecting anomalies
+[2025-12-15 20:20:44] Total anomalies detected: 33
+[2025-12-15 20:20:44] Finished detect_anomalies
+[2025-12-15 20:20:44] Generating anomaly report
+[2025-12-15 20:20:44] Generating anomaly plot
+[2025-12-15 20:20:44] Anomaly plot saved successfully
+[2025-12-15 21:28:48] Cleaning data
+[2025-12-15 21:28:48] Rows after cleaning: 492
+[2025-12-15 21:28:48] Calculating indicators
+[2025-12-15 21:28:48] Started detect_anomalies
+[2025-12-15 21:28:48] Detecting anomalies
+[2025-12-15 21:28:48] Total anomalies detected: 42
+[2025-12-15 21:28:48] Finished detect_anomalies
+[2025-12-15 21:28:48] Generating anomaly report
+[2025-12-15 21:28:48] Generating anomaly plot
+[2025-12-15 21:28:49] Anomaly plot saved successfully
+[2025-12-16 11:28:10] Cleaning data
+[2025-12-16 11:28:10] Rows after cleaning: 492
+[2025-12-16 11:28:10] Calculating indicators
+[2025-12-16 11:28:10] Started detect_anomalies
+[2025-12-16 11:28:10] Detecting anomalies
+[2025-12-16 11:28:10] Total anomalies detected: 42
+[2025-12-16 11:28:10] Finished detect_anomalies
+[2025-12-16 11:28:10] Generating anomaly report
+[2025-12-16 11:28:10] Generating anomaly plot
+[2025-12-16 11:28:10] Anomaly plot saved successfully
+[2025-12-16 11:31:15] Cleaning data
+[2025-12-16 11:31:15] Rows after cleaning: 492
+[2025-12-16 11:31:15] Calculating indicators
+[2025-12-16 11:31:15] Started detect_anomalies
+[2025-12-16 11:31:15] Detecting anomalies
+[2025-12-16 11:31:15] Total anomalies detected: 42
+[2025-12-16 11:31:15] Finished detect_anomalies
+[2025-12-16 11:31:15] Generating anomaly report
+[2025-12-16 11:31:15] Generating anomaly plot
+[2025-12-16 11:31:15] Anomaly plot saved successfully
+[2025-12-16 11:32:35] Cleaning data
+[2025-12-16 11:32:35] Rows after cleaning: 492
+[2025-12-16 11:32:35] Calculating indicators
+[2025-12-16 11:32:35] Started detect_anomalies
+[2025-12-16 11:32:35] Detecting anomalies
+[2025-12-16 11:32:35] Total anomalies detected: 42
+[2025-12-16 11:32:35] Finished detect_anomalies
+[2025-12-16 11:32:35] Generating anomaly report
+[2025-12-16 11:32:35] Generating anomaly plot
+[2025-12-16 11:32:36] Anomaly plot saved successfully
+[2025-12-16 12:04:30] Cleaning data
+[2025-12-16 12:04:30] Rows after cleaning: 492
+[2025-12-16 12:04:30] Calculating indicators
+[2025-12-16 12:04:30] Started detect_anomalies
+[2025-12-16 12:04:30] Detecting anomalies
+[2025-12-16 12:04:30] Total anomalies detected: 42
+[2025-12-16 12:04:30] Finished detect_anomalies
+[2025-12-16 12:04:30] Generating anomaly report
+[2025-12-16 12:04:30] Generating anomaly plot
+[2025-12-16 12:04:30] Anomaly plot saved successfully
+[2025-12-16 12:55:57] Cleaning data
+[2025-12-16 12:57:00] Cleaning data
+[2025-12-16 12:57:00] Rows after cleaning: 492
+[2025-12-16 12:57:00] Calculating indicators
+[2025-12-16 12:57:00] Started detect_anomalies
+[2025-12-16 12:57:00] Detecting anomalies
+[2025-12-16 12:57:00] Total anomalies detected: 42
+[2025-12-16 12:57:00] Finished detect_anomalies
+[2025-12-16 12:57:00] Generating anomaly report
+[2025-12-16 12:57:00] Generating anomaly plot
+[2025-12-16 12:57:00] Anomaly plot saved successfully
